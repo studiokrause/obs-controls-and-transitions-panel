@@ -11,6 +11,10 @@ so you can dock them along the bottom of the window and give the space back to p
 *The two bottom rows of an OBS window. The Status Panel at the bottom right is a separate plugin,
 [obs-status-panel](https://github.com/studiokrause/obs-status-panel).*
 
+![Full OBS Studio window with the horizontal panels at the bottom](docs/hpanels-full.png)
+
+*The same panels in the full OBS window (demo content).*
+
 Each plugin is installed on its own: use one, two or all three.
 
 ## Transitions - Studio Mode (H)
